@@ -1,7 +1,7 @@
 apiVersion: v2
 name: nexus
-version: 3.99.0
-appVersion: "3.99.0"
+version: 3.99.2
+appVersion: "3.99.2"
 kubeVersion: ">= 1.13.0"
 description: Sonatype Nexus Repository Manager Helm Chart
 type: application
